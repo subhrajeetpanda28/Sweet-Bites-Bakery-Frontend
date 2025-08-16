@@ -1,0 +1,151 @@
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 3rem 5%;
+  background: linear-gradient(135deg, #e7f1ff, #c1d9ff);
+  color: #0d3b66;
+  flex-wrap: wrap;
+  min-height: 100vh;
+  position: relative;
+}
+
+.hero-content {
+  flex: 1 1 400px;
+  max-width: 600px;
+}
+
+.hero-title {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+  color: #1a73e8;
+}
+
+.hero-btn {
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  padding: 0.85rem 2rem;
+  font-size: 1.1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-bottom: 3rem;
+}
+
+.hero-btn:hover {
+  background-color: #0d47a1;
+}
+
+/* Features row */
+.hero-features {
+  display: flex;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.feature-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #0d3b66;
+}
+
+.feature-item span {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero-image-container {
+  flex: 1 1 300px;
+  max-width: 650px;
+  text-align: center;
+  position: relative;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 650px;
+  border-radius: 15px;
+  object-fit: cover;
+  box-shadow: 0 10px 20px rgba(13, 59, 102, 0.3);
+}
+
+/* Scroll down indicator */
+.scroll-down-indicator {
+  position: absolute;
+  bottom: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #0d3b66;
+  text-align: center;
+  font-weight: 600;
+  cursor: default;
+  user-select: none;
+}
+
+.scroll-down-indicator .arrow {
+  font-size: 2rem;
+  animation: bounce 2s infinite;
+  display: block;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(10px); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-section {
+    flex-direction: column;
+    padding: 2rem 3%;
+    min-height: auto;
+  }
+
+  .hero-title {
+    font-size: 2.2rem;
+    text-align: center;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+    text-align: center;
+  }
+
+  .hero-btn {
+    display: block;
+    margin: 0 auto 2rem;
+  }
+
+  .hero-features {
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+  }
+
+  .hero-image-container {
+    max-width: 100%;
+    position: relative;
+  }
+
+  .hero-image {
+    max-width: 100%;
+  }
+
+  .scroll-down-indicator {
+    position: relative;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 1rem;
+  }
+}

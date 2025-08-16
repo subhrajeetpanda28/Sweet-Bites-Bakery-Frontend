@@ -1,0 +1,240 @@
+/* General cart container */
+.cart-container {
+  min-height: calc(100vh - 80px); 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px 120px; 
+  box-sizing: border-box;
+}
+
+
+.cart-container h2 {
+  font-size: 2.4rem;
+  color: #0d47a1;
+  margin-bottom: 40px;
+}
+
+.cart-items {
+  display: grid;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 30px;
+  /* default 2 columns for desktop */
+  grid-template-columns: repeat(2, 1fr);
+}
+
+/* Cart card styling */
+.cart-card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 87, 146, 0.1);
+  padding: 12px;
+  display: flex;
+  gap: 15px;
+  transition: transform 0.3s ease;
+}
+
+.cart-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Image */
+.cart-card img {
+  width: 140px;
+  height: 140px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* Info section */
+.cart-info {
+  flex: 1;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.cart-info h4 {
+  color: #005792;
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+
+.cart-info p {
+  font-weight: 600;
+  color: #0d47a1;
+  margin-bottom: 10px;
+}
+
+/* Quantity buttons */
+.quantity {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.quantity button {
+  background: #0d47a1;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 12px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.2s ease;
+}
+
+.quantity button:hover {
+  background: #005792;
+}
+
+.quantity span {
+  font-weight: 600;
+  min-width: 20px;
+  text-align: center;
+}
+
+/* Remove button */
+.remove {
+  background: #e53935;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.remove:hover {
+  background: #b71c1c;
+}
+
+/* Cart total */
+.cart-total .btn-group {
+  display: flex;
+  gap: 15px; /* gap between buttons */
+  justify-content: center; /* center align */
+  flex-wrap: wrap; /* wrap on small screens */
+}
+
+/* Checkout / Clear Cart buttons */
+.cart-total .btn-group {
+  display: flex;
+  gap: 15px; /* gap between buttons */
+  justify-content: center; /* center align */
+  flex-wrap: wrap; /* wrap on small screens */
+}
+
+/* Place Order button - standout */
+.cart-total .checkout-btn.place-order {
+  background: #007bff; /* brighter blue */
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 25px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.2s ease;
+}
+
+.cart-total .checkout-btn.place-order:hover {
+  background: green; /* darker shade on hover */
+}
+
+/* Clear Cart button */
+.cart-total .checkout-btn.clear-cart {
+  background: black; /* slightly darker blue */
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 25px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.2s ease;
+}
+
+.cart-total .checkout-btn.clear-cart:hover {
+  background: red; /* darker shade on hover */
+}
+
+
+/* Empty cart message */
+.empty {
+  color: #005792;
+  font-size: 1.2rem;
+  margin-top: 40px;
+}
+
+
+/* Popup overlay */
+.order-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 87, 146, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* Popup content */
+.popup-content {
+  background: #ffffff;
+  padding: 30px 40px;
+  border-radius: 16px;
+  text-align: center;
+  max-width: 400px;
+  box-shadow: 0 8px 20px rgba(0, 87, 146, 0.2);
+}
+
+.popup-content h3 {
+  color: #0d47a1;
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.popup-content p {
+  color: #005792;
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.popup-content .checkout-btn {
+  padding: 10px 25px;
+  background-color: aqua;
+  border-radius: 15px;
+}
+
+
+/* Responsive */
+@media (max-width: 991px) {
+  .cart-items {
+    grid-template-columns: 1fr; /* single column for tablets & mobiles */
+  }
+
+  .cart-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .cart-card img {
+    width: 100%;
+    height: 200px;
+  }
+
+  .cart-info {
+    align-items: center;
+  }
+
+  .cart-total {
+    text-align: center;
+  }
+}

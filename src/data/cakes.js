@@ -1,0 +1,23 @@
+const cakes = [
+    { id: 1, name: "Blue Vanila Cake", price: 399, image: "/assets/gallery/cakes/1.jpg" },
+    { id: 2, name: "Fruits Cake", price: 400, image: "/assets/gallery/cakes/2.jpg" },
+    { id: 3, name: "3 Layer Cake", price: 400, image: "/assets/gallery/cakes/3.jpg" },
+    { id: 4, name: "Flavour Cakes", price: 400, image: "/assets/gallery/cakes/4.jpg" },
+    { id: 5, name: "Fruits Cake", price: 400, image: "/assets/gallery/cakes/5.jpg" },
+    { id: 6, name: "Chocolate Cake", price: 400, image: "/assets/gallery/cakes/6.jpg" },
+    { id: 7, name: "Mixed Fruits Cake", price: 400, image: "/assets/gallery/cakes/7.jpg" },
+    { id: 8, name: "Chocolate Cake", price: 400, image: "/assets/gallery/cakes/8.jpg" },
+    { id: 9, name: "Mixed Fruit Cake", price: 400, image: "/assets/gallery/cakes/9.jpg" },
+    { id: 10, name: "Flavoured Cake", price: 400, image: "/assets/gallery/cakes/10.jpg" },
+    { id: 11, name: "Choco-Vanila Cake", price: 400, image: "/assets/gallery/cakes/11.webp" },
+    { id: 12, name: "Red-Velvet Cake", price: 400, image: "/assets/gallery/cakes/12.webp" },
+    { id: 13, name: "Choco-Vanila Cake", price: 400, image: "/assets/gallery/cakes/13.webp" },
+    { id: 14, name: "Choco-Chips Cake", price: 400, image: "/assets/gallery/cakes/14.webp" },
+    { id: 15, name: "Choco-Chips Cake", price: 400, image: "/assets/gallery/cakes/15.webp" },
+    { id: 16, name: "Green-Apple Cake", price: 400, image: "/assets/gallery/cakes/16.webp" },
+    { id: 17, name: "Butterscotch Cake", price: 400, image: "/assets/gallery/cakes/17.webp" },
+    { id: 18, name: "Chocolate Cake", price: 400, image: "/assets/gallery/cakes/18.webp" },
+    { id: 19, name: "Micky-Mouse Cake", price: 400, image: "/assets/gallery/cakes/19.jpeg" },
+    { id: 20, name: "Barbioe-Doll Cake", price: 400, image: "/assets/gallery/cakes/20.jpeg" },
+];
+export default cakes;

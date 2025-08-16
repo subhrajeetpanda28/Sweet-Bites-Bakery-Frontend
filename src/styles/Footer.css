@@ -1,0 +1,41 @@
+.footer-container {
+  background: linear-gradient(180deg, rgba(11,59,92,0.98), rgba(11,59,92,0.98)); 
+  color: var(--white); /* using the same variable */
+  text-align: center;
+  padding: 20px 16px;
+  /* margin-top: 40px; */
+}
+
+.footer-content {
+  margin-bottom: 10px;
+}
+
+.footer-title {
+  font-size: 1.6rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: var(--primary); /* matches the navbar highlight color */
+}
+
+.footer-contact {
+  margin: 4px 0;
+  font-size: 1rem;
+  color: var(--white);
+}
+
+.footer-copy {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.8);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-title {
+    font-size: 1.4rem;
+  }
+  .footer-contact,
+  .footer-copy {
+    font-size: 0.95rem;
+  }
+}

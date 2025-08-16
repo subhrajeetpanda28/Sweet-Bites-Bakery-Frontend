@@ -1,0 +1,181 @@
+/* src/styles/Navbar.css */
+
+/* Basic variables (adjust to your blue palette) */
+:root{
+  --primary: aqua; /* bootstrap info blue */
+  --bg: #0b3b5c; /* deep navy-ish bg for navbar */
+  --white: #ffffff;
+  --glass: rgba(255,255,255,0.06);
+}
+
+/* Header wrapper */
+.sb-navbar{
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: linear-gradient(180deg, rgba(11,59,92,0.98), rgba(11,59,92,0.98));
+  transition: background 0.25s ease, box-shadow 0.25s ease, padding 0.25s ease;
+  padding: 17px 0;
+}
+
+/* When scrolled */
+.sb-navbar-scrolled{
+  background: linear-gradient(180deg, rgba(11,59,92,0.98), rgba(11,59,92,0.98));
+  box-shadow: 0 6px 18px rgba(9, 30, 60, 0.25);
+  padding: 10px 0;
+}
+
+/* Container to align items */
+.sb-container{
+  width: 92%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+/* Brand */
+.sb-brand{
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  cursor: pointer;
+}
+.sb-logo{
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  border-radius: 20px;
+  background: var(--glass);
+  padding: 5px;
+}
+.sb-title{
+  color: var(--white);
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: 0.2px;
+}
+
+/* Nav */
+.sb-nav ul{
+  list-style: none;
+  display: flex;
+  gap: 0.1rem;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+.sb-nav li a{
+  display: inline-block;
+  padding: 10px 14px;
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: background 150ms ease, color 150ms ease, transform 100ms ease;
+}
+.sb-nav li a:hover{
+  color: var(--primary);
+  transform: translateY(-1px);
+}
+
+/* Active link style */
+.sb-nav li a.active{
+  color: var(--primary);
+  font-weight: 700;
+  background: rgba(255,255,255,0.06);
+  box-shadow: inset 0 -2px 0 var(--primary);
+}
+
+/* Hamburger button (hidden on desktop) */
+.sb-hamburger{
+  display: none;
+  background: none;
+  border: none;
+  color: var(--white);
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+
+.cart-link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  font-size: 1.2rem;
+}
+
+.cart-count {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  background: red;
+  color: #fff;
+  font-size: 0.75rem;
+  padding: 2px 6px;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+
+/* Responsive: Tablet and below */
+@media (max-width: 991px){
+  .sb-title{ font-size: 1rem; }
+  .sb-nav ul{ gap: 0; }
+  .sb-nav li a{ padding: 9px 12px; }
+}
+
+/* Mobile layout */
+@media (max-width: 767px){
+  .sb-hamburger{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* Hide nav by default on mobile */
+  .sb-nav{
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: linear-gradient(180deg, rgba(11,59,92,0.98), rgba(8,34,55,0.98));
+    transform: translateY(-10px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 200ms ease, transform 200ms ease;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    margin: 0 12px;
+  }
+  .sb-nav.open{
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .sb-nav ul{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 12px;
+  }
+
+  .sb-nav li a{
+    padding: 12px 16px;
+    font-size: 1rem;
+    border-radius: 8px;
+  }
+
+  /* Slight spacing for brand + hamburger */
+  .sb-container{ gap: 0.6rem; }
+}
+
+/* Small phones */
+@media (max-width: 420px){
+  .sb-logo{ width: 40px; height: 40px; }
+  .sb-title{ font-size: 0.95rem; }
+  .sb-nav li a{ padding: 10px 12px; font-size: 0.95rem; }
+}
